@@ -25,7 +25,7 @@ Apart from the components for the PCBs you need the following hardware:
 
 ### Mechanical parts
 The following mechanical parts are required for the assembly
-* 4 + 4x per Target Stack Shield 16mm Spacer M2.5 ([Product for reference](https://octopart.com/971160151-w%C3%BCrth+elektronik-75373745?r=sp))
+* 4 + 4x per Target Stack Shield 16mm Standoff M2.5 ([Product for reference](https://octopart.com/971160151-w%C3%BCrth+elektronik-75373745?r=sp))
 * 6x Screw M2.5x5mm
 * 10x M2.5 hex nut
 
