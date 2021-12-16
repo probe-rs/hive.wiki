@@ -1,4 +1,4 @@
-This wiki contains in-depth information about the hive hardware, its functions and how to build one yourself.
+This wiki contains in-depth information about the Hive hardware, its functions and how to build one yourself.
 
 # Hive
 The Hive hardware is a testrack built on the basis of a Raspberry Pi 4B. The purpose of the entire Hive project is to enable automated testing of the probe-rs software directly on a multitude of probe & target combinations.
