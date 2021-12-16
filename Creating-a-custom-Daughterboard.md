@@ -6,8 +6,9 @@ Generally there are no specific guides on how to organize the targets on the Dau
 In order to ease the creation of a new Daughterboard the Hive repository contains a [Daughterboard template](https://github.com/probe-rs/hive/tree/new-design/daughterboard/daughterboard_template) KiCad Project. Simply clone the repo and copy the template. Make sure to rename the files to a name which matches your new Daughterboard.
 
 ## Schematics
-There is one schematic for each target (target0.sch, target1.sch, ...). Please place your target and the corresponding parts into one of those schematics and connect them accordingly. For the proper wiring of the debug connections, please follow the recommendations of your target's documentation. The GPIO generally don't need any external pull resistors, unless required by the target. The UART TX and UART RX connections need to be connected to the respective bus connectors of the target (TX to RX, RX to TX)
+There is one schematic for each target (target0.sch, target1.sch, ...). Please place your target and the corresponding parts into one of those schematics and connect them accordingly. For the proper wiring of the debug connections, please follow the recommendations of your target's documentation. The GPIO generally don't need any external pull resistors, unless required by the target. The UART TX and UART RX connections need to be connected to the respective bus connectors of the target (TX to RX, RX to TX).
 
+If there are any unused debug connections it is recommended to tie those connections to ground via a pulldown resistor.
 ## Pull Request
 Once you've finished your Daughterboard and verified the design, feel free to submit a pull request so we can integrate it into the Daughterboard collection in the repository.
 
