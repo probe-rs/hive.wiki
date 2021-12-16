@@ -20,7 +20,7 @@ The rough dimension of an entire assembly with connected Daughterboards and 8 Ta
 ## In-Depth Function
 The four probe channels contain the required signals for both JTAG and SWD operation. The channels are routed through the stacking connectors on each Stack Shield. Additionally for further testing possibilities there are four GPIO channels which are connected to the Raspberry Pi. Each channel contains 
 four GPIO and one UART bus. Just like the probe channels the GPIO channels are routed through the stacking connectors.
-**IMAGE HERE CHANNEL OVERVIEW**
+![Channel overview](./assets/images/channel_overview.JPG)
 
 ### Probe Stack Shield
 The probe stack shield is very simple and only contains four ARM 10Pin debug connectors to attach the probes to as well as a 3.3V source to provide the reference voltage for the probes. The signals of the connectors/channels are directly connected to the stacking connector of the shield where they are connected to each attached Target Stack Shield.
