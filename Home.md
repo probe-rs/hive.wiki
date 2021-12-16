@@ -33,6 +33,5 @@ The Target Stack Shield contains all the bus switches to connect the provided pr
 With this layout only one target and probe combination can be tested at any given time on a single Target Stack Shield.
 
 The Bus switches are controlled by a 16-Bit IO Expander. The expander is in turn controlled by the Raspberry Pi via an I2C bus. As each of the IO Expanders are connected to the same bus the Target Stack Shields need to be configured for the correct address by using the provided solder-bridges on the shield.
-
-**IMAGE HERE TARGET STACK SHIELD FUNCTIONAL DIAGRAM**
+![Target Stack Shield functional diagram](./assets/images/tss_functional_diagram.JPG)
  
