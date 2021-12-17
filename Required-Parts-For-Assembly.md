@@ -18,6 +18,8 @@ The required parts for each PCB can be obtained from the Octopart partlists link
 
 Some parts can be altered or used from different manufacturers as long as certain conditions are met. Please refer to the Description column of the partlists to learn more.
 
+For the required parts of each Daughterboard please refer to their respective readme files.
+
 Apart from the components for the PCBs you need the following hardware:
 * Raspberry Pi 4B
 * SD Card (min 8GB) for Raspberry Pi
