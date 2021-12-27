@@ -34,8 +34,11 @@ The following mechanical parts are required for the assembly
 You can mount the Daughterboard to the Target Stack Shield by either using screws or magnets. Using magnets is recommended, as it lets you swap Daughterboards without having to disassemble the rack:
 
 **Screws:**
-* 1x per Target Stack Shield: Screw M2.5x8 
-* 1x per Target Stack Shield: M2.5 hex nut
+* 1x Screw M2.5x8 
+* 1x M2.5 hex nut
+* 1x M2.5 2.5mm spacer
+
+per Target Stack Shield
 
 **Magnets:**
 * 1x per Target Stack Shield: Discmagnet height: 2.5-3mm diameter: 5-6mm recommended adhesive force: 700g
