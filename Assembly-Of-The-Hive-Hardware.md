@@ -23,7 +23,6 @@ Please make sure to wait the recommended hardening period of the glue before app
 ## Target Stack Shield Positions
 Before you assemble the testrack it is mandatory to set the solder bridges of the Target Stack Shields to their respective positions. Please use the instructions on the silkscreen as a reference:
 ![Stack position](./assets/images/stack_position.JPG)
-The Target Stack Shield closest to the Raspberry Pi is on position 0!
 
 ## Testrack assembly
 Please use the image below as reference to assemble the testrack. It is recommended to start at the top and work down to the Raspberry Pi. This way it is easier to connect the stack connectors.
