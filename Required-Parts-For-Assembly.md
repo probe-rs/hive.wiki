@@ -27,7 +27,19 @@ Apart from the components for the PCBs you need the following hardware:
 
 ### Mechanical parts
 The following mechanical parts are required for the assembly
-* 4 + 4x per Target Stack Shield 16mm Standoff M2.5 ([Product for reference](https://octopart.com/971160151-w%C3%BCrth+elektronik-75373745?r=sp))
+* 4 + 4x per Target Stack Shield: 16mm Standoff M2.5 ([Product for reference](https://octopart.com/971160151-w%C3%BCrth+elektronik-75373745?r=sp))
 * 6x Screw M2.5x5mm
 * 10x M2.5 hex nut
 
+You can mount the Daughterboard to the Target Stack Shield by either using screws or magnets. Using magnets is recommended, as it lets you swap Daughterboards without having to disassemble the rack:
+
+**Screws:**
+* 1x per Target Stack Shield: Screw M2.5x8 
+* 1x per Target Stack Shield: M2.5 hex nut
+
+**Magnets:**
+* 1x per Target Stack Shield: Discmagnet height: 2.5-3mm diameter: 5-6mm recommended adhesive force: 700g
+* 1x per Daughterboard: Discmagnet height: 1-3mm diameter: 5-6mm recommended adhesive force: 700g
+* Strong Glue suitable to glue magnets to PCB (Recommended: UHU Max Repair Power)
+
+The stated adhesive force was used in the prototype and is recommended. You are free to use different values. Before gluing the magnets please make sure to get the polarity right. Please check the [assembly of the Hive hardware](https://github.com/probe-rs/hive/wiki/Assembly-Of-The-Hive-Hardware) page for more details and recommended orientation.
