@@ -21,5 +21,5 @@ As there is a M2.5 pass through hole at those positions for the optional screw m
 Please make sure to wait the recommended hardening period of the glue before applying any force onto the magnets.
 
 ## Testrack assembly
-
-
+Please use the image below as reference to assemble the testrack. It is recommended to start at the top and work down to the Raspberry Pi. This way it is easier to connect the stack connectors.
+![Hive assembly](./assets/images/assembly.JPG)
