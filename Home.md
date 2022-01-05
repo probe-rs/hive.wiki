@@ -14,8 +14,8 @@ The Hive testrack consists of the following key parts:
 Where the Raspberry Pi, Probe Stack Shield and Target Stack Shields are stacked on top of each other. Each Target Stack Shield can hold one Daughterboard each.
 The Raspberry Pi is responsible for running the tests and is the interface of communication with the outside world and the other shields. The Probe Stack Shields contains the necessary connectors to attach up to 4 Probes to the testrack, while the Target Stack Shields contain all the necessary switches to attach each probe to each target on its connected Daughterboard. The Daughterboards in turn contain up to four MCU Targets which can either run at 3.3V or 5V.
 
-The rough dimension of an entire assembly with connected Daughterboards and 8 Target Stack Shields is as follows: XXcm x XXcm x XXcm
-**IMAGE HERE**
+The rough dimension of an entire assembly with connected Daughterboards and 8 Target Stack Shields is as follows: 8cm x 17cm x 8.5cm (height x width x depth)
+![Hive](https://github.com/probe-rs/hive/blob/new-design/renders_3dmodels/Assembly/assembly_basic_front.bmp)
 
 ## In-Depth Function
 The four probe channels contain the required signals for both JTAG and SWD operation. The channels are routed through the stacking connectors on each Stack Shield. Additionally for further testing possibilities there are four GPIO channels which are connected to the Raspberry Pi. Each channel contains 
